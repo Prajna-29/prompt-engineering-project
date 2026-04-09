@@ -1,0 +1,55 @@
+PROMPT 1:
+
+Subject: Application for Software Engineer Position
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Software Engineer position at your organization. I have a strong passion for technology and problem-solving, and I am eager to contribute to your team.
+
+I am confident that my skills and enthusiasm make me a suitable candidate for this role. I would welcome the opportunity to discuss my application further.
+
+Thank you for your time and consideration.
+
+Sincerely,  
+Prajna
+----------------------------------------------------------------------------------------------------------------------------
+
+PROMPT 2:
+
+Subject: Application for Software Engineer Role
+
+Dear Hiring Manager,
+
+I am writing to apply for the Software Engineer role. I am an Electronics and Communication Engineering student with skills in Python and Arduino, along with a strong interest in AI and problem-solving.
+
+I have worked on projects involving embedded systems and have developed a practical understanding of programming and system design. I am eager to apply my technical skills and continue learning in a professional environment.
+
+I would appreciate the opportunity to contribute to your team.
+
+Thank you for your consideration.
+
+Sincerely,  
+Prajna
+
+----------------------------------------------------------------------------------------------------------------------------
+
+PROMPT 3:
+
+Subject: Application for Software Engineer Position
+
+Dear Hiring Manager,
+
+I am an Electronics and Communication Engineering student with hands-on experience in Arduino-based projects and prompt engineering. I am writing to express my interest in the Software Engineer role.
+
+My background has helped me develop strong problem-solving abilities, technical skills in Python, and effective communication. I am particularly interested in working with innovative technologies and contributing to impactful solutions.
+
+I am confident that my skills and enthusiasm make me a strong fit for this role.
+
+Thank you for your time and consideration.
+
+Sincerely,  
+Prajna
+
+
+----------------------------------------------------------------------------------------------------------------------------
+

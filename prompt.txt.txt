@@ -1,0 +1,15 @@
+PROMPT 1:
+
+Write a professional email applying for a software engineer role.
+
+PROMPT 2:
+
+Write a professional email applying for a software engineer role.
+Candidate: ECE student with Arduino and Python skills.
+Tone: Formal and concise.
+
+PROMPT 3:
+
+Act as a professional HR assistant.
+Write a job application email for an ECE student with experience in Arduino projects and prompt engineering.
+Keep it formal, short, and impactful.
